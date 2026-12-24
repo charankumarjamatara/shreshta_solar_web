@@ -1,0 +1,8 @@
+export { default as HomeHero } from './HomeHero.jsx'
+export { default as AboutIntro } from './AboutIntro.jsx'
+export { default as SolarSolutions } from './SolarSolutions.jsx'
+export { default as Services } from './Services.jsx'
+export { default as WhyChooseUs } from './WhyChooseUs.jsx'
+export { default as ProjectsGallery } from './ProjectsGallery.jsx'
+export { default as Collaborations } from './Collaborations.jsx'
+export { default as QuoteSection } from './QuoteSection.jsx'

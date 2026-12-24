@@ -1,0 +1,214 @@
+/* ==========================================================================
+   Shreshta Associates — Central Design Tokens (Official Logo Palette)
+   Source of truth: Official logo (src/assets/logos/shreshta-associates-logo.jpg)
+   White/warm-neutral canvas · Orange & gold primary · Green, indigo & blue accents.
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------------
+     1. Brand Colors (Exact logo palette)
+     ------------------------------------------------------------------------ */
+  --color-logo-orange: #F07F00;       /* Sun rays & "Shreshta" mid-tone */
+  --color-logo-orange-deep: #E94F0F;  /* "Shreshta" lower wordmark dominant */
+  --color-logo-gold: #F9B900;         /* Sun highlight & roof peak */
+  --color-logo-plug-yellow: #FFC94D;  /* Clean-energy plug icon highlight */
+  --color-logo-green: #00A65A;        /* "ASSOCIATES" & leaf emblem (accent only) */
+  --color-logo-indigo: #3B2B98;       /* Solar panel border / deep frame */
+  --color-logo-blue: #0086C3;         /* Solar panel cell center */
+  --color-logo-gray: #8D7C75;         /* "SINCE 2014" warm neutral */
+
+  /* ------------------------------------------------------------------------
+     2. Semantic Role Tokens (Derived strictly from logo hues)
+     Accessible darkened/tinted variants ensure WCAG AA (>= 4.5:1) contrast.
+     ------------------------------------------------------------------------ */
+  /* Primary — Solar Orange (darkened to pass WCAG AA >= 4.5:1 with white text) */
+  --color-primary: #C9410A;           /* White text contrast 4.95:1 (AA PASS) */
+  --color-primary-hover: #A93405;     /* Pressed / hover state (6.60:1) */
+  --color-primary-bright: var(--color-logo-orange);
+  --color-primary-ink: #B54007;       /* Small text / eyebrow on light bg (AA >= 5.2:1) */
+  --color-primary-soft: #FFF4E8;      /* Restrained warm surface tint */
+  --color-primary-border: #F5CFA8;    /* Subtle accent border */
+
+  /* Secondary Accent — Eco Green (small supporting accents only, never dominant bg) */
+  --color-secondary: #007A42;         /* Accessible icon/text on white (AA 5.44:1) */
+  --color-secondary-hover: #006335;
+  --color-secondary-bright: var(--color-logo-green);
+  --color-secondary-soft: #ECF8F2;
+  --color-secondary-border: #B3E2CA;
+
+  /* Structural Dark Anchor — Deep Panel Indigo (used whenever a dark surface is needed) */
+  --color-anchor: var(--color-logo-indigo);
+  --color-anchor-dark: #251A63;       /* Deepened #3B2B98 for footer / dark bands */
+  --color-anchor-muted: #5648AC;
+  --color-anchor-soft: #F1EFFB;
+  --color-anchor-border: #CFC8EE;
+
+  /* Accent — Solar Cell Blue & Solar Gold */
+  --color-accent-blue: var(--color-logo-blue);
+  --color-accent-blue-dark: #006391;  /* AA 6.00:1 on white */
+  --color-accent-blue-soft: #EDF6FB;
+  --color-accent-blue-border: #C4E2F2;
+  --color-accent-gold: var(--color-logo-gold);
+  --color-accent-gold-soft: #FFF9E6;
+
+  /* Neutrals — White canvas & warm grays harmonized with #8D7C75 */
+  --color-bg: #FFFFFF;
+  --color-bg-subtle: #F7F6F3;
+  --color-bg-muted: #EFECE7;
+  --color-surface: #FFFFFF;
+  --color-surface-raised: #FFFFFF;
+
+  --color-border: #E4E0DA;
+  --color-border-strong: #CAC3BA;
+  --color-border-dark: rgba(255, 255, 255, 0.16);
+  --color-border-dark-strong: rgba(255, 255, 255, 0.28);
+
+  --color-text: #1F1C1A;              /* Rich charcoal for headings & body */
+  --color-text-secondary: #4E4843;    /* Secondary prose (AA >= 8.5:1 on white) */
+  --color-text-muted: #665D56;        /* Metadata/captions (AA >= 6.2:1 on white) */
+  --color-text-inverse: #FFFFFF;
+  --color-text-inverse-muted: rgba(255, 255, 255, 0.82);
+
+  /* Overlays & Scrims (Neutral / Indigo — zero green overlays) */
+  --overlay-backdrop: rgba(22, 18, 42, 0.52);
+  --overlay-modal: rgba(22, 18, 42, 0.82);
+
+  /* ------------------------------------------------------------------------
+     3. Typography Hierarchy
+     ------------------------------------------------------------------------ */
+  --font-heading: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Fluid responsive type scale (360px -> 1440px) */
+  --text-xs: 0.75rem;                                      /* 12px */
+  --text-sm: 0.875rem;                                     /* 14px */
+  --text-base: 1rem;                                       /* 16px */
+  --text-lg: 1.125rem;                                     /* 18px */
+  --text-xl: 1.25rem;                                      /* 20px */
+  --text-2xl: clamp(1.375rem, 1.15rem + 0.9vw, 1.75rem);   /* 22px -> 28px */
+  --text-3xl: clamp(1.75rem, 1.35rem + 1.6vw, 2.5rem);     /* 28px -> 40px */
+  --text-4xl: clamp(2.125rem, 1.45rem + 2.8vw, 3.5rem);    /* 34px -> 56px */
+
+  --leading-tight: 1.12;
+  --leading-snug: 1.28;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.7;
+
+  --tracking-tight: -0.025em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.08em;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-extrabold: 800;
+
+  /* ------------------------------------------------------------------------
+     4. Spacing System (4px base grid)
+     ------------------------------------------------------------------------ */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-7: 1.75rem;   /* 28px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+  --space-24: 6rem;     /* 96px */
+
+  /* Responsive section vertical rhythm */
+  --section-py-sm: clamp(2.25rem, 1.75rem + 2vw, 3.5rem);
+  --section-py: clamp(3.5rem, 2.5rem + 3.2vw, 5.5rem);
+  --section-py-lg: clamp(4.25rem, 3rem + 4.2vw, 6.75rem);
+
+  /* ------------------------------------------------------------------------
+     5. Layout & Containers
+     Breakpoints: 360px / 390px / 768px / 1024px / 1440px
+     ------------------------------------------------------------------------ */
+  --container-narrow: 48rem;   /* 768px */
+  --container-max: 75rem;      /* 1200px */
+  --container-wide: 82.5rem;   /* 1320px */
+  --container-px: clamp(1rem, 0.75rem + 1.5vw, 2rem);
+
+  /* Floating rounded header footprint (single source for scroll-margin-top & hero offset) */
+  --header-height: 4.25rem;           /* 68px inner capsule desktop */
+  --header-offset-mobile: 5rem;       /* 80px total */
+  --header-offset-desktop: 5.75rem;   /* 92px total */
+
+  /* ------------------------------------------------------------------------
+     6. Border Radius Conventions
+     ------------------------------------------------------------------------ */
+  --radius-xs: 0.25rem;    /* 4px */
+  --radius-sm: 0.5rem;     /* 8px */
+  --radius-md: 0.75rem;    /* 12px */
+  --radius-lg: 1rem;       /* 16px */
+  --radius-xl: 1.5rem;     /* 24px — hero media frame */
+  --radius-full: 9999px;   /* floating pill header, CTAs, badges */
+
+  /* ------------------------------------------------------------------------
+     7. Elevation (Warm neutral / subtle indigo depth — zero green shadows)
+     ------------------------------------------------------------------------ */
+  --shadow-xs: 0 1px 2px rgba(31, 28, 26, 0.05);
+  --shadow-sm: 0 4px 12px rgba(31, 28, 26, 0.06);
+  --shadow-md: 0 12px 28px rgba(31, 28, 26, 0.09);
+  --shadow-nav: 0 10px 28px rgba(37, 26, 99, 0.09), 0 2px 6px rgba(31, 28, 26, 0.04);
+  --shadow-hero-media: 0 20px 48px rgba(37, 26, 99, 0.12), 0 4px 12px rgba(31, 28, 26, 0.05);
+
+  /* ------------------------------------------------------------------------
+     8. Interaction & Transitions
+     ------------------------------------------------------------------------ */
+  --tap-min: 2.75rem;      /* 44px minimum touch target */
+  --transition-fast: 150ms cubic-bezier(0.2, 0, 0, 1);
+  --transition-base: 220ms cubic-bezier(0.2, 0, 0, 1);
+  --transition-slow: 320ms cubic-bezier(0.2, 0, 0, 1);
+
+  /* ------------------------------------------------------------------------
+     9. Z-Index Layers
+     ------------------------------------------------------------------------ */
+  --z-base: 1;
+  --z-header: 40;
+  --z-drawer: 60;
+  --z-modal: 80;
+}
+
+/* Tailwind v4 theme bridge — keeps utility classes synced to the same tokens */
+@theme inline {
+  --color-brand-orange: var(--color-logo-orange);
+  --color-brand-orange-deep: var(--color-logo-orange-deep);
+  --color-brand-gold: var(--color-logo-gold);
+  --color-brand-green: var(--color-logo-green);
+  --color-brand-indigo: var(--color-logo-indigo);
+  --color-brand-blue: var(--color-logo-blue);
+  --color-brand-gray: var(--color-logo-gray);
+
+  --color-primary: var(--color-primary);
+  --color-primary-hover: var(--color-primary-hover);
+  --color-primary-ink: var(--color-primary-ink);
+  --color-primary-soft: var(--color-primary-soft);
+
+  --color-secondary: var(--color-secondary);
+  --color-secondary-hover: var(--color-secondary-hover);
+  --color-secondary-soft: var(--color-secondary-soft);
+
+  --color-anchor: var(--color-anchor);
+  --color-anchor-dark: var(--color-anchor-dark);
+
+  --color-surface: var(--color-surface);
+  --color-surface-subtle: var(--color-bg-subtle);
+  --color-surface-muted: var(--color-bg-muted);
+
+  --color-line: var(--color-border);
+  --color-line-strong: var(--color-border-strong);
+
+  --color-ink: var(--color-text);
+  --color-ink-secondary: var(--color-text-secondary);
+  --color-ink-muted: var(--color-text-muted);
+
+  --font-heading: var(--font-heading);
+  --font-body: var(--font-body);
+}

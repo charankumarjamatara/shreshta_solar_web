@@ -1,0 +1,159 @@
+/* ==========================================================================
+   Shreshta Associates — Responsive Layout Utilities
+   Mobile-first breakpoints: 360px base, 768px tablet, 1024px desktop, 1440px wide
+   ========================================================================== */
+
+@layer components {
+  .site-main {
+    flex: 1 0 auto;
+    width: 100%;
+  }
+
+  /* Containers */
+  .container-site {
+    width: 100%;
+    max-width: var(--container-max);
+    margin-inline: auto;
+    padding-inline: var(--container-px);
+  }
+
+  .container-site--narrow {
+    max-width: var(--container-narrow);
+  }
+
+  .container-site--wide {
+    max-width: var(--container-wide);
+  }
+
+  /* Sections & surface alternation */
+  .section {
+    padding-block: var(--section-py);
+    width: 100%;
+  }
+
+  .section--sm {
+    padding-block: var(--section-py-sm);
+  }
+
+  .section--lg {
+    padding-block: var(--section-py-lg);
+  }
+
+  .section--white {
+    background-color: var(--color-bg);
+  }
+
+  .section--subtle {
+    background-color: var(--color-bg-subtle);
+  }
+
+  .section--muted {
+    background-color: var(--color-bg-muted);
+  }
+
+  .section--anchor {
+    background-color: var(--color-anchor-dark);
+    color: var(--color-text-inverse);
+  }
+
+  .section--anchor h1,
+  .section--anchor h2,
+  .section--anchor h3,
+  .section--anchor h4 {
+    color: var(--color-text-inverse);
+  }
+
+  .section--anchor p {
+    color: var(--color-text-inverse-muted);
+  }
+
+  /* Mobile-first responsive grids */
+  .grid-responsive {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-5);
+  }
+
+  @media (min-width: 768px) {
+    .grid-responsive {
+      gap: var(--space-6);
+    }
+
+    .grid-responsive--2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .grid-responsive--3 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .grid-responsive--4 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .grid-responsive--3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .grid-responsive--4 {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  /* Standard responsive image frame */
+  .media-frame {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+    background-color: var(--color-bg-muted);
+    aspect-ratio: 16 / 10;
+  }
+
+  .media-frame--square {
+    aspect-ratio: 1 / 1;
+  }
+
+  .media-frame--wide {
+    aspect-ratio: 16 / 9;
+  }
+
+  .media-frame > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* Visually hidden utility for accessibility */
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  /* Skip link */
+  .skip-link {
+    position: absolute;
+    top: -100%;
+    left: var(--space-4);
+    z-index: 100;
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-sm);
+    background-color: var(--color-anchor-dark);
+    color: var(--color-text-inverse);
+    font-weight: var(--weight-semibold);
+    font-size: var(--text-sm);
+  }
+
+  .skip-link:focus {
+    top: var(--space-4);
+  }
+}
