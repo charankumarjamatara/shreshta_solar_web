@@ -28,14 +28,14 @@ export default function Collaborations() {
           className="collaborations-carousel"
           speed={51}
           direction="left"
-          renderItem={(brand) => (
+          renderItem={(brand, { isClone }) => (
             <div className="brand-tile">
               {brand.logo ? (
                 <img
                   src={brand.logo}
-                  alt={brand.logoAlt || brand.name}
-                  className="brand-tile__logo"
-                  loading="lazy"
+                  alt={isClone ? '' : brand.logoAlt || brand.name}
+                  className={`brand-tile__logo brand-tile__logo--${brand.id}`}
+                  loading="eager"
                   decoding="async"
                   draggable={false}
                 />

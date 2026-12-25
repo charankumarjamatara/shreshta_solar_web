@@ -1,61 +1,58 @@
 /**
- * Solar industry brand names referenced on the existing website (Reference 3).
- *
- * No verified official logo files or partnership agreements are currently in the
- * repository, so `logo` and `logoAlt` remain null and entries render as clean,
- * uniform text labels pending client confirmation.
+ * Solar industry brand names and logo assets referenced in the Collaborations
+ * carousel. Logos are served directly from `public/logos/`.
  *
  * Do NOT claim authorized dealer, official distributor, certified installer,
- * strategic partner, or exclusive partner status until confirmed by the client.
+ * strategic partner, or exclusive partner status unless confirmed by the client.
  */
 export const collaborations = [
   {
     id: 'renew',
     name: 'ReNew',
-    logo: null,
-    logoAlt: null,
+    logo: '/logos/renew.jpg',
+    logoAlt: 'ReNew Power logo',
     status: 'pending-client-confirmation',
   },
   {
     id: 'waaree',
     name: 'Waaree',
-    logo: null,
-    logoAlt: null,
+    logo: '/logos/waaree.jpg',
+    logoAlt: 'Waaree logo',
     status: 'pending-client-confirmation',
   },
   {
     id: 'adani-solar',
     name: 'Adani Solar',
-    logo: null,
-    logoAlt: null,
+    logo: '/logos/adani-solar.png',
+    logoAlt: 'Adani Solar logo',
     status: 'pending-client-confirmation',
   },
   {
     id: 'luminous-solar',
     name: 'Luminous Solar',
-    logo: null,
-    logoAlt: null,
+    logo: '/logos/luminous-solar.png',
+    logoAlt: 'Luminous logo',
     status: 'pending-client-confirmation',
   },
   {
     id: 'v-guard',
     name: 'V-Guard',
-    logo: null,
-    logoAlt: null,
+    logo: '/logos/v-guard.jpg',
+    logoAlt: 'V-Guard logo',
     status: 'pending-client-confirmation',
   },
   {
     id: 'mahindra-solarize',
     name: 'Mahindra Solarize',
-    logo: null,
-    logoAlt: null,
+    logo: '/logos/mahindra-solarize.jpg',
+    logoAlt: 'Mahindra Solarize logo',
     status: 'pending-client-confirmation',
   },
   {
     id: 'vikram-solar',
     name: 'Vikram Solar',
-    logo: null,
-    logoAlt: null,
+    logo: '/logos/vikram-solar.png',
+    logoAlt: 'Vikram Solar logo',
     status: 'pending-client-confirmation',
   },
 ]
